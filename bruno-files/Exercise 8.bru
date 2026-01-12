@@ -1,0 +1,23 @@
+meta {
+  name: Exercise 8
+  type: http
+  seq: 8
+}
+
+put {
+  url: http://localhost:8080/exercise8
+  body: none
+  auth: inherit
+}
+
+body:json {
+  {
+    "firstNumber": 1,
+    "secondNumber": 7
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

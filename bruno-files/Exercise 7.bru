@@ -1,0 +1,27 @@
+meta {
+  name: Exercise 7
+  type: http
+  seq: 7
+}
+
+get {
+  url: http://localhost:8080/exercise7/:operation
+  body: json
+  auth: inherit
+}
+
+params:path {
+  operation: division
+}
+
+body:json {
+  {
+    "firstNumber": 1,
+    "secondNumber": 7
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

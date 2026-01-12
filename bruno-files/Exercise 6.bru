@@ -1,0 +1,21 @@
+meta {
+  name: Exercise 6
+  type: http
+  seq: 6
+}
+
+get {
+  url: http://localhost:8080/exercise6?a=5&b=3
+  body: none
+  auth: inherit
+}
+
+params:query {
+  a: 5
+  b: 3
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}
